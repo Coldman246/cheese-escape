@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cheese Escape</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🧀 Cheese Escape 🧀</h1>
+        
+        <div class="stats-container">
+            <div class="stat">
+                <span class="stat-label">Score:</span>
+                <span id="score" class="stat-value">0</span>
+            </div>
+            <div class="stat">
+                <span class="stat-label">Time:</span>
+                <span id="timer" class="stat-value">0s</span>
+            </div>
+        </div>
+
+        <div id="gameContainer" class="game-container">
+            <div id="cheese" class="cheese">🧀</div>
+            <div id="mouse" class="mouse">🐭</div>
+        </div>
+
+        <div class="controls">
+            <p>Use <strong>Arrow Keys</strong> or <strong>WASD</strong> to move</p>
+            <p>Escape from the mouse for as long as possible!</p>
+        </div>
+
+        <div id="gameOverMessage" class="game-over-message hidden">
+            <h2>Game Over!</h2>
+            <p id="finalScore"></p>
+            <p id="finalTime"></p>
+            <button id="restartBtn" class="restart-button">Play Again</button>
+        </div>
+
+        <button id="pauseBtn" class="pause-button">Pause</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
